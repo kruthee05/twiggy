@@ -28,9 +28,9 @@ Read [ARCHITECTURE.md](ARCHITECTURE.md) for the request flow, trust boundaries, 
    .\start_local.ps1
    ```
 
-   Frontend: `http://localhost:5173`  
-   Backend: `http://localhost:8000`  
-   Health: `http://localhost:8000/health`
+   - Frontend: `http://localhost:5173`
+   - Backend: `http://localhost:8000`
+   - Health: `http://localhost:8000/health`
 
 ## Docker
 
