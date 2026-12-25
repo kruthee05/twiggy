@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.git
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+frontend/node_modules/
+frontend/dist/
+evals/eval_results*.json
+evals/eval_results*.csv
